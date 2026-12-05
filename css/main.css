@@ -471,6 +471,15 @@
 .password-item__title--dark {
   color: #2aab97;
 }
+.password-item__title--characters {
+  cursor: pointer;
+}
+.password-item__title--characters-light:hover {
+  color: #ff8a00;
+}
+.password-item__title--characters-dark:hover {
+  color: #ffffff;
+}
 .password-item__characters-title {
   margin-bottom: 3.4rem;
 }
